@@ -1,1 +1,0 @@
-La ruta actual es: /mnt/c/Users/Usuario/Desktop/Practicas Bash FIUBA/GUIA-1-BASH
