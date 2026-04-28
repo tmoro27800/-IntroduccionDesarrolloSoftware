@@ -1,0 +1,2 @@
+La fecha actual es: Thu Mar 26 03:39:42 UTC 2026
+La ruta actual es: /mnt/c/Users/Usuario/Desktop/Practicas Bash FIUBA/GUIA-1-BASH
